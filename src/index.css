@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-dark: #000000;
+  --color-card: #111111;
+  --color-gray-text: #9ca3af;
+  --color-green-profit: #4ade80;
+  --color-red-loss: #ef4444;
+}
