@@ -7,3 +7,7 @@
   --color-green-profit: #4ade80;
   --color-red-loss: #ef4444;
 }
+
+html, body {
+  background: #1a1a1a;
+}
